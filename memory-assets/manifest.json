@@ -1,0 +1,97 @@
+{
+  "first-date": [
+    "/memory-assets/first-date/01.webp",
+    "/memory-assets/first-date/02.webp",
+    "/memory-assets/first-date/03.webp",
+    "/memory-assets/first-date/04.webp"
+  ],
+  "care": [
+    "/memory-assets/care/01.webp",
+    "/memory-assets/care/02.webp",
+    "/memory-assets/care/03.webp",
+    "/memory-assets/care/04.webp",
+    "/memory-assets/care/05.webp",
+    "/memory-assets/care/06.webp",
+    "/memory-assets/care/07.webp",
+    "/memory-assets/care/08.webp",
+    "/memory-assets/care/09.webp",
+    "/memory-assets/care/10.webp",
+    "/memory-assets/care/11.webp",
+    "/memory-assets/care/12.webp"
+  ],
+  "birthday-everyday": [
+    "/memory-assets/birthday-everyday/01.webp",
+    "/memory-assets/birthday-everyday/02.webp",
+    "/memory-assets/birthday-everyday/03.webp",
+    "/memory-assets/birthday-everyday/04.webp",
+    "/memory-assets/birthday-everyday/05.webp",
+    "/memory-assets/birthday-everyday/06.webp",
+    "/memory-assets/birthday-everyday/07.webp",
+    "/memory-assets/birthday-everyday/08.webp",
+    "/memory-assets/birthday-everyday/09.webp",
+    "/memory-assets/birthday-everyday/10.webp",
+    "/memory-assets/birthday-everyday/11.webp",
+    "/memory-assets/birthday-everyday/12.webp"
+  ],
+  "guilin": [
+    "/memory-assets/guilin/01.webp",
+    "/memory-assets/guilin/02.webp",
+    "/memory-assets/guilin/03.webp",
+    "/memory-assets/guilin/04.webp",
+    "/memory-assets/guilin/05.webp",
+    "/memory-assets/guilin/06.webp",
+    "/memory-assets/guilin/07.webp",
+    "/memory-assets/guilin/08.webp",
+    "/memory-assets/guilin/09.webp",
+    "/memory-assets/guilin/10.webp",
+    "/memory-assets/guilin/11.webp",
+    "/memory-assets/guilin/12.webp"
+  ],
+  "library-xian": [
+    "/memory-assets/library-xian/01.webp",
+    "/memory-assets/library-xian/02.webp",
+    "/memory-assets/library-xian/03.webp",
+    "/memory-assets/library-xian/04.webp",
+    "/memory-assets/library-xian/05.webp",
+    "/memory-assets/library-xian/06.webp",
+    "/memory-assets/library-xian/07.webp",
+    "/memory-assets/library-xian/08.webp",
+    "/memory-assets/library-xian/09.webp",
+    "/memory-assets/library-xian/10.webp",
+    "/memory-assets/library-xian/11.webp",
+    "/memory-assets/library-xian/12.webp"
+  ],
+  "graduation": [
+    "/memory-assets/graduation/01.webp",
+    "/memory-assets/graduation/02.webp",
+    "/memory-assets/graduation/03.webp",
+    "/memory-assets/graduation/04.webp",
+    "/memory-assets/graduation/05.webp",
+    "/memory-assets/graduation/06.webp",
+    "/memory-assets/graduation/07.webp",
+    "/memory-assets/graduation/08.webp",
+    "/memory-assets/graduation/09.webp",
+    "/memory-assets/graduation/10.webp",
+    "/memory-assets/graduation/11.webp",
+    "/memory-assets/graduation/12.webp"
+  ],
+  "long-distance": [
+    "/memory-assets/long-distance/01.webp",
+    "/memory-assets/long-distance/02.webp",
+    "/memory-assets/long-distance/03.webp",
+    "/memory-assets/long-distance/04.webp",
+    "/memory-assets/long-distance/05.webp",
+    "/memory-assets/long-distance/06.webp",
+    "/memory-assets/long-distance/07.webp",
+    "/memory-assets/long-distance/08.webp",
+    "/memory-assets/long-distance/09.webp",
+    "/memory-assets/long-distance/10.webp",
+    "/memory-assets/long-distance/11.webp",
+    "/memory-assets/long-distance/12.webp"
+  ],
+  "shanghai-home": [
+    "/memory-assets/shanghai-home/01.webp",
+    "/memory-assets/shanghai-home/02.webp",
+    "/memory-assets/shanghai-home/03.webp"
+  ]
+}
